@@ -1,0 +1,24 @@
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.*
+terraform/*.tfvars
+terraform/*.tfvars.json
+terraform/crash.log
+terraform/override.tf
+terraform/override.tf.json
+terraform/*_override.tf
+terraform/*_override.tf.json
+
+# Credentials and keys
+*.pem
+*.key
+*.json
+!website/*.json
+
+# Ansible
+ansible/*.retry
+
+# Python
+__pycache__/
+*.pyc
